@@ -172,13 +172,6 @@ curl -X POST http://localhost:8000/batch \
 
 ---
 
-##  Running Tests
-
-```bash
-pytest tests/ -v
-```
-
----
 
 ##  Tech Stack
 
@@ -206,13 +199,6 @@ pytest tests/ -v
 - **Hardware:** NVIDIA GPU (CUDA) or CPU fallback
 
 ---
-
-##  License
-
-MIT License — see [LICENSE](LICENSE) for details.
-
----
-
 ##  Author
 
 Built by Vishwani Venishetty
